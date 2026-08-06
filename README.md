@@ -40,20 +40,21 @@ Here are some ideas to get you started:
   <img src="https://img.shields.io/badge/-openSUSE-73BA25?style=for-the-badge&logo=opensuse&logoColor=white" alt="Open SuSE" />
   <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=Ubuntu&logoColor=white" alt="Ubuntu" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white" alt="Windows" />
 </p>
 <p align="left">
   <img src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff" alt="Bash" />
+  <img src="https://custom-icon-badges.demolab.com/badge/PowerShell-5391FE?logo=powershell-white&logoColor=fff" alt="PowerShell" />
   <img src="https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff" alt="CSS" />
   <img src="https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white" alt="Html" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/jQuery-0769AD?logo=jquery&logoColor=fff" alt="jQuery" />
   <img src="https://img.shields.io/badge/JSON-000?logo=json&logoColor=fff" alt="JSON" />
   <img src="https://img.shields.io/badge/php-%23777BB4.svg?&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://custom-icon-badges.demolab.com/badge/PowerShell-5391FE?logo=powershell-white&logoColor=fff" alt="PowerShell" />
   <!-- <img src="" alt="" /> -->
   <!-- <img src="" alt="" /> -->
   <!-- <img src="" alt="" /> -->
 </p>
 
 ### 📫 Establish Contact
-  <img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white" alt="Gmail" /> 
-*   **Electronic Mail :** [jrarochac@gmail.com](mailto:jrarochac@gmail.com)
+*   **Electronic Mail :** <img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white" alt="Gmail" /> [jrarochac@gmail.com](mailto:jrarochac@gmail.com)
