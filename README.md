@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 <!-- Centered Header Banner & Greeting -->
 <p align="center">
-  <img src="https://vercel.app👋&fontSize=40" alt="Header Banner" />
+  <img src="'playa caimanes.svg' alt="Header Banner" />
 </p>
 
 ### 🧑‍💻 About Me
