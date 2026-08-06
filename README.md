@@ -57,4 +57,4 @@ Here are some ideas to get you started:
 </p>
 
 ### 📫 Establish Contact
-*   **Electronic Mail :** <img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white" alt="Gmail" /> [jrarochac@gmail.com](mailto:jrarochac@gmail.com)
+*   **Electronic Mail :** [jrarochac@gmail.com](mailto:jrarochac@gmail.com)
