@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 <!-- Centered Header Banner & Greeting -->
 <p align="center">
-  <img src="'playa caimanes.svg' alt="Header Banner" />
+  <img src="'playa_caimanes.svg' alt="Header Banner" />
 </p>
 
 ### 🧑‍💻 About Me
