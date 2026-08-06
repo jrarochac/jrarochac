@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!--  -->
+<!--
 **jrarochac/jrarochac** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -13,7 +13,7 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
-<!--  -->
+-->
 
 <!-- Centered Header Banner & Greeting -->
 <p align="center">
@@ -21,6 +21,7 @@ Here are some ideas to get you started:
 </p>
 
 ### 🧑‍💻 About Me
+  SysAdmin, Software Developer, #Linux, Amante del mar, Pescador, #Life.
 - **Current Role:** Software Designer specializing in backend infrastructure.
 - **Focus Areas:** Actively building distributed systems and microservices using Go and Kubernetes.
 - **Community:** Open-source contributor sharing insights on modern engineering practices.
